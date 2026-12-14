@@ -322,7 +322,7 @@ pytest -v
 **Anusha Hasan**  
 Final-Year BS Computer Science Student | KIET  
 - **GitHub:** [https://github.com/Anusha-hasan25](https://github.com/Anusha-hasan25)  
-- **LinkedIn:** [https://linkedin.com/in/Anusha-hasan25/](https://www.linkedin.com/in/anushahasan25/)
+- **LinkedIn:** [https://www.linkedin.com/in/anushahasan25/](https://www.linkedin.com/in/anushahasan25/)
 
 ---
 
